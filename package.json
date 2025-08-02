@@ -1,0 +1,13 @@
+{
+  "name": "hello-world-ts",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "parcel public/index.html",
+    "build": "parcel build public/index.html"
+  },
+  "devDependencies": {
+    "parcel": "^2.9.3",
+    "typescript": "^5.8.3"
+  }
+}
